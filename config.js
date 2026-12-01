@@ -7,8 +7,8 @@
    ciphertext.
    ============================================================ */
 export const GITHUB = {
-  owner: "YOUR_GITHUB_USERNAME",   // e.g. janedoe
-  repo: "YOUR_REPO_NAME",          // e.g. vault-ledger
+  owner: "xiirennn",   // e.g. janedoe
+  repo: "vault-ledger",          // e.g. vault-ledger
   branch: "main",
 };
 
